@@ -1,0 +1,1 @@
+import CartView from '@/components/CartView';export default function Cart(){return <main className="wrap" style={{paddingTop:60,maxWidth:900}}><p className="muted" style={{letterSpacing:'.15em'}}>YOUR SELECTION</p><h1 className="serif" style={{fontSize:48,fontWeight:400}}>Shopping bag</h1><CartView/></main>}
